@@ -306,14 +306,107 @@
       "title": "Building in the Age of AI",
       "category": "Building",
       "status": "progress",
-      "hasDraft": false,
-      "wordCountTarget": 2000,
-      "teaser": "How do we build better in the age of AI? Storytelling is the oldest and newest technology.",
+      "hasDraft": true,
+      "wordCountTarget": 711,
+      "teaser": "Building has never been easier. As AI makes execution abundant, the scarce advantages become judgment, coordination and strategic clarity — knowing what's worth building, and rallying people, capital and technology behind it.",
       "cadenceTeaser": "How do we build better in the age of AI? What happens when AI models democratize the tools at a founder's disposal?",
-      "dek": "How do we build better in the age of AI? Storytelling is the oldest and newest technology.",
-      "body": [],
+      "dek": "What happens when execution becomes abundant but judgment and coordination remain scarce?",
+      "body": [
+        {
+          "type": "p",
+          "text": "Building has never been easier. The distance from idea to product is the shortest it has ever been."
+        },
+        {
+          "type": "p",
+          "text": "Over a trillion dollars came off software stocks during the <a class=\"underline-link\" target=\"_blank\" rel=\"noopener\" href=\"https://www.wsj.com/finance/stocks/the-1-6-trillion-meltdown-that-swept-through-software-stocks-86c8b3a2\">SaaSpocalypse</a>, partly because code is now easy to create. The founders of creator platform Stan built Stanley in 14 days, a new product that now earns the company <a class=\"underline-link\" target=\"_blank\" rel=\"noopener\" href=\"https://www.businessinsider.com/vibe-coded-7-figure-tool-startup-4-steps-followed-2026-7\">$3 million</a> a year. Tools like Anthropic's Claude Code and Lovable have opened up entrepreneurship to a generation of non-technical builders who can create software simply by describing what they want."
+        },
+        {
+          "type": "p",
+          "text": "Historically, building a business demanded considerable operational capabilities: managing people, allocating capital and controlling costs. While these challenges remain, businesses emerging in the age of AI now face a different set of competitive questions. Before it was “How do I build this with only x, y and z?” Now it’s “How do I build more efficiently with a, b, c, d and e?”"
+        },
+        {
+          "type": "p",
+          "text": "A lot of people who experience the same problems will arrive at similar ideas, and now with AI tools at their disposal, they can turn those ideas into products. The competitive challenge is no longer “how to build”, but “how do I remain differentiated?” and “how do I capture an audience’s attention?”"
+        },
+        {
+          "type": "p",
+          "text": "Some builders are taking on the \"<a class=\"underline-link\" target=\"_blank\" rel=\"noopener\" href=\"https://substack.com/@build40for40/posts\">40 products in 40 days</a>\" challenge, launching a new product each day to see what sticks. When an individual can wake up with an idea in the morning and have a working prototype before lunch, software alone is becoming a less defensible moat."
+        },
+        {
+          "type": "p",
+          "text": "Product is dead. Positioning is not."
+        },
+        {
+          "type": "h2",
+          "text": "The paradox of abundance"
+        },
+        {
+          "type": "p",
+          "text": "As the barriers to building fall, the barriers to choosing what to build rise."
+        },
+        {
+          "type": "p",
+          "text": "An abundance of tools, ideas and opportunities can leave founders struggling to decide what is worth their time. The bottleneck of entrepreneurship has now shifted away from execution and towards discernment."
+        },
+        {
+          "type": "p",
+          "text": "The ability to make effective use of AI depends on two fundamental human capabilities:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Agency:</strong> the ability to initiate action and take ownership of its consequences.",
+            "<strong>Judgment:</strong> the ability to determine what matters, exercise taste and direct resources toward a meaningful objective."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "AI can expand the universe of possibilities for a founder, but it cannot help a founder evaluate what is worth dedicating their life to. It can help a founder evaluate different use cases or scenarios, but it cannot assume responsibility for the choices they make."
+        },
+        {
+          "type": "p",
+          "text": "The risk of abundance is not simply that founders build the wrong things. It is that they build too many things without developing the conviction to pursue any one of them deeply enough."
+        },
+        {
+          "type": "h2",
+          "text": "The coordination challenge"
+        },
+        {
+          "type": "p",
+          "text": "Once a founder has identified what is worth building, another challenge that generally emerges is coordinating people, technology and money around a shared objective."
+        },
+        {
+          "type": "p",
+          "text": "A company is, among other things, a collective undertaking. Its customers, employees and investors must each find a reason to participate in its ambition. As individual execution becomes easier, coordination within an organization becomes ever more important. A team that is producing twice as many outputs isn’t necessarily a team that is making twice as much progress towards a company’s strategic objective."
+        },
+        {
+          "type": "p",
+          "text": "This is where having strategic clarity as a founder becomes a competitive advantage. What does this mean precisely? It means knowing the past, present and future of a company: <em>where</em> the company is going, <em>why</em> that destination matters, and <em>how</em> each person contributes to getting there. AI can speed up a company's movement, but it needs strategic clarity to give that movement direction and purpose."
+        },
+        {
+          "type": "h2",
+          "text": "Building with strategic clarity"
+        },
+        {
+          "type": "p",
+          "text": "The defining challenge of entrepreneurship in the age of AI is not simply learning how to build faster, but learning how to build with strategic clarity."
+        },
+        {
+          "type": "p",
+          "text": "As execution becomes increasingly abundant, the next generation of extraordinary founders will be distinguished by their judgment to identify a problem worth solving, their conviction to commit to the customers who have that problem, and their agency to mobilize people, capital and technology around that shared ambition."
+        },
+        {
+          "type": "p",
+          "text": "<strong>Building has never been easier. Building something that matters is an entirely different challenge.</strong>"
+        },
+        {
+          "type": "p",
+          "text": "Whereas building a product requires execution, building a company requires customer trust, distribution, organizational alignment, commercial judgment, capital allocation – and perhaps, more importantly, sustained conviction. AI considerably lowers the barriers to the former. It is no substitute for the latter."
+        }
+      ],
       "type": "Thesis",
-      "date": "2026-11"
+      "date": "2026-11",
+      "publishedAt": "2026-11-30"
     },
     {
       "id": "what-is-an-eklipse",

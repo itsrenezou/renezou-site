@@ -614,6 +614,9 @@ main {
   margin: 40px 0 14px;
 }
 .essay-body p { margin: 0 0 18px; }
+.essay-body ul.essay-list { margin: 0 0 18px; padding-left: 22px; }
+.essay-body ul.essay-list li { margin: 0 0 8px; padding-left: 4px; }
+.essay-body ul.essay-list li::marker { color: var(--forest); }
 .essay-body p.pull {
   font-family: var(--font-serif);
   font-size: var(--text-lg);

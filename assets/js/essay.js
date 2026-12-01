@@ -20,6 +20,8 @@
           .join("");
         return `<div class="stat-table cols-${block.headers.length}">${head}${rows}</div>`;
       }
+      case "ul":
+        return `<ul class="essay-list">${block.items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
       case "p":
       default:
         return `<p>${block.text}</p>`;
