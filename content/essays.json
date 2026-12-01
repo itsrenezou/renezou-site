@@ -522,7 +522,7 @@
     },
     {
       "id": "capitals-and-ambitions",
-      "order": 6,
+      "order": 7,
       "title": "Capitals & Ambitions",
       "category": "Capital",
       "status": "progress",
@@ -536,8 +536,23 @@
       "date": "2026-12"
     },
     {
-      "id": "incubation-of-the-incubators",
+      "id": "what-is-strategic-velocity",
       "order": 5,
+      "title": "What is Strategic Velocity",
+      "category": "Strategy",
+      "status": "progress",
+      "hasDraft": false,
+      "wordCountTarget": 0,
+      "teaser": "Speed without direction is activity. Direction without speed is aspiration. Velocity is the rate of progress.",
+      "cadenceTeaser": "Speed without direction is activity. Direction without speed is aspiration. Velocity is the rate of progress.",
+      "dek": "Speed without direction is activity. Direction without speed is aspiration. Velocity is the rate of progress.",
+      "body": [],
+      "type": "Thesis",
+      "date": "2026-12"
+    },
+    {
+      "id": "incubation-of-the-incubators",
+      "order": 6,
       "title": "Before YC was YC",
       "category": "Networks",
       "status": "progress",
