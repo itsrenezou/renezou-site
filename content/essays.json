@@ -540,6 +540,21 @@
       "date": "2027-01"
     },
     {
+      "id": "incubation-of-the-incubators",
+      "order": 8,
+      "title": "Before the Unicorns",
+      "category": "Networks",
+      "status": "progress",
+      "hasDraft": false,
+      "wordCountTarget": 0,
+      "teaser": "How a small experiment in funding founders over summer break in Cambridge rewrote the rules of entrepreneurship.",
+      "cadenceTeaser": "How a small experiment in funding founders over summer break in Cambridge rewrote the rules of entrepreneurship.",
+      "dek": "How a small experiment in funding founders over summer break in Cambridge rewrote the rules of entrepreneurship.",
+      "body": [],
+      "type": "Essay",
+      "date": "2027-02"
+    },
+    {
       "id": "what-is-strategic-velocity",
       "order": 5,
       "title": "What is Strategic Velocity?",
@@ -552,21 +567,6 @@
       "dek": "Speed without direction is activity. Direction without speed is aspiration. Velocity is the rate of progress.",
       "body": [],
       "type": "Methodology",
-      "date": "2026-12"
-    },
-    {
-      "id": "incubation-of-the-incubators",
-      "order": 6,
-      "title": "Before the Unicorns",
-      "category": "Networks",
-      "status": "progress",
-      "hasDraft": false,
-      "wordCountTarget": 0,
-      "teaser": "How a small experiment in funding founders over summer break in Cambridge rewrote the rules of entrepreneurship.",
-      "cadenceTeaser": "How a small experiment in funding founders over summer break in Cambridge rewrote the rules of entrepreneurship.",
-      "dek": "How a small experiment in funding founders over summer break in Cambridge rewrote the rules of entrepreneurship.",
-      "body": [],
-      "type": "Essay",
       "date": "2026-12"
     }
   ]
