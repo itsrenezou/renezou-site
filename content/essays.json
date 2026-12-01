@@ -538,14 +538,14 @@
     {
       "id": "incubation-of-the-incubators",
       "order": 5,
-      "title": "Incubating of Incubators",
+      "title": "Before YC was YC",
       "category": "Networks",
       "status": "progress",
       "hasDraft": false,
       "wordCountTarget": 0,
-      "teaser": "What were the early days like at Y Combinator, Techstars and Station F? What incubated the incubators?",
-      "cadenceTeaser": "What were the early days like at Y Combinator, Techstars and Station F? What incubated the incubators?",
-      "dek": "What were the early days like at Y Combinator, Techstars and Station F? What incubated the incubators?",
+      "teaser": "How a small experiment in funding founders over the summer rewrote the rules of entrepreneurship.",
+      "cadenceTeaser": "How a small experiment in funding founders over the summer rewrote the rules of entrepreneurship.",
+      "dek": "How a small experiment in funding founders over the summer rewrote the rules of entrepreneurship.",
       "body": [],
       "type": "Essay",
       "date": "2026-12"
