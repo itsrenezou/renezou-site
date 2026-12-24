@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   // Based / orbit / grown — shown in the sidebar
   basedCity: "New York, New York",
   basedTimezone: "America/New_York",
-  orbit: "London · San Francisco · Cambridge",
+  orbit: "San Francisco · London · Cambridge",
   grown: "Guangzhou · Shanghai · Paris · Beijing · Singapore",
 
   // Google Analytics 4 — paste your Measurement ID (starts with "G-")
