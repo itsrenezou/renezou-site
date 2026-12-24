@@ -5,8 +5,11 @@
 // ---------------------------------------------------------------
 (function () {
   const CFG = window.SITE_CONFIG;
-  let path = location.pathname.split("/").pop() || "index.html";
-  if (path === "writing") path = "index.html"; // /writing serves a copy of index.html
+  // Vercel serves clean URLs (/stack) while local dev serves /stack.html, so
+  // compare page names without the extension.
+  const pageName = (p) => (p.split("/").pop() || "index").replace(/\.html$/, "");
+  let page = pageName(location.pathname);
+  if (page === "writing") page = "index"; // /writing serves a copy of index.html
 
   const NAV = [
     { href: "index.html", label: "Writing", sub: "6", subId: "nav-essay-count" },
@@ -16,7 +19,7 @@
 
   function navHtml() {
     return NAV.map((item) => {
-      const active = path === item.href ? " active" : "";
+      const active = page === pageName(item.href) ? " active" : "";
       return `<a class="nav-link${active}" href="${item.href}">${item.label}${
         item.sub ? `<span class="sub"${item.subId ? ` id="${item.subId}"` : ""}>${item.sub}</span>` : ""
       }</a>`;
